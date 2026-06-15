@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Georgia, serif;
+  font-feature-settings: "kern" 1, "liga" 1;
+  margin: 0;
+  padding: 0;
+}
+
+/* Nice subtle scrollbar for the app */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(38, 48, 61, 0.18);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(38, 48, 61, 0.3);
+}
